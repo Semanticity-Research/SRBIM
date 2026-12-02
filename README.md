@@ -96,9 +96,6 @@ pip install open3d
 
 ## Data Preparation
 
-### Our Dataset (To be released soon)
-<!-- The link for raw FBX Models (open Landsacpe ). Optionally,can also be downloaded [[here](https://drive.google.com/drive/folders/1dF1WHWCpI4NJpkJBm4jStjLFcSBzH6Ep?usp=sharing)] -->
-
 How we  prepare the dataset:
 - Mining the data from the raw FBX Model (open Landsacpe ) and convert it to point cloud data.
 - Texture mapping and colorization of the mesh with the .jpg file.
